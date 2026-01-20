@@ -1,0 +1,42 @@
+### GET request to example server
+GET http://localhost:8080/customer/dashboard
+
+###
+POST http://localhost:8080/auth/sign-up
+Content-Type: application/json
+
+{
+  "username": "abror",
+  "password": "root123"
+}
+
+###
+POST http://localhost:8080/auth/sign-in
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "admin"
+}
+
+
+### abror   eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhYnJvciIsImlhdCI6MTc2ODc2NDg3NSwiZXhwIjoxNzY4NzY4NDc1fQ.oApgVd8I6N8UhMHg27NUow5Xa1igqFWOfi4QQEJj-tQ
+
+### admin   eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc2ODc2NTAwMywiZXhwIjoxNzY4NzY4NjAzfQ.Ozsj9pIEB2zl8rRUK9YeCcEreRMc3m0wT32yR5M2b1g
+
+### moder   eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtb2RlcmF0b3IiLCJpYXQiOjE3Njg3NjQ5NzIsImV4cCI6MTc2ODc2ODU3Mn0.5h7596AW0-CJ2cB1NTygahqggyvtHpVswqko63mRF40
+
+
+###
+GET http://localhost:8080/customer/dashboard
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtb2RlcmF0b3IiLCJpYXQiOjE3Njg3NjQ5NzIsImV4cCI6MTc2ODc2ODU3Mn0.5h7596AW0-CJ2cB1NTygahqggyvtHpVswqko63mRF40
+
+
+###
+GET http://localhost:8080/admin/dash
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtb2RlcmF0b3IiLCJpYXQiOjE3Njg3NjQ5NzIsImV4cCI6MTc2ODc2ODU3Mn0.5h7596AW0-CJ2cB1NTygahqggyvtHpVswqko63mRF40
+
+
+###
+GET http://localhost:8080/moderator/dash
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtb2RlcmF0b3IiLCJpYXQiOjE3Njg3NjQ5NzIsImV4cCI6MTc2ODc2ODU3Mn0.5h7596AW0-CJ2cB1NTygahqggyvtHpVswqko63mRF40
